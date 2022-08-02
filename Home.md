@@ -1,7 +1,8 @@
-`pledge-manager` is a platform for real-time funcing campaigns, 
+`pledge-manager` is a real-time funding platform. This Wiki acts as a technical documentation for the platform.
 
-This Wiki acts as a technical documentation for `pledge-manager`. Please note the following housekeeping notes about this Wiki: 
-- The Wiki repository is cloned and edited locally before it is pushed to the actual Wiki. Hence please do not attempt to modify the Wiki directly from the Github site
+Please note the following housekeeping notes about this Wiki: 
+- The platform source code repository can be cloned from [here](https://github.com/khaledhikmat/pledge-manager).
+- The Wiki repository is cloned and edited locally before it is pushed to the actual Wiki. Hence please do not attempt to modify the Wiki directly from the Github site.
 - Relative paths in Github wikis are a little strange. Provided that there is a `media` folder with images, the `Home` page only uses the following format to link an image:  
 
 ```

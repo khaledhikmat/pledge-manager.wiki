@@ -6,19 +6,16 @@ General Info
 Developer Notes
 ========
 - [[Getting Started|Getting Started]]
-- [[VS Code Settings|VS Code]]
-- [[Github Actions|Actions]]
-- [[.NET5|Dotnet5]]
-- [[Nuget|Nuget]]
+- [[Backend|Backend]]
+- [[Frontend|Frontend]]
 
 Design Notes
 ========
-- [[Data Source|Data Source]]
-- [[Index Process|Index Process]]
-- [[Explore Process|Explore Process]]
+- [[Data Store|Data Store]]
 
 Deployment
 ========
-- [[Docker|Docker]]
+- [[Dapr|Dapr]]
 - [[Kubernetes|Kubernetes]]
+- [[Azure Container Apps|Azure Container Apps]]
 
