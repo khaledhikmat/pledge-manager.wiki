@@ -1,13 +1,20 @@
-The easiest way to edxperiment with `pledge-manager` is to run it locally. This page describes how you can do that.
+The easiest way to experiment with `pledge-manager` is to run it locally. This page describes how you can do that.
 
 ## Pre-requisites
+
+The following are needed to be installed on your local machine:
 
 - [Docker](https://docs.docker.com/get-docker/)
 - [DAPR](https://docs.dapr.io/getting-started/)
 
+*Please note that DAPR auto-runs Redis and Zipkin Docker containers.* 
+
 ## SignalR Service
 
-TBA
+Using an Azure account, create a free SignalR service and get its connection string. Since this is a secret, never check it in source. Instead update these two shell scripts to have your SignalR connection string:
+
+- `./src/backend/campaigns/start-selfhosted.sh`
+- `./src/frontend/api/start-selfhosted.sh`
 
 ## Redis
 

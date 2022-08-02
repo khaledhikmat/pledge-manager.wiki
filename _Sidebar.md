@@ -16,8 +16,8 @@ Design Notes
 
 Deployment
 ========
-- [[Dapr|Dapr]]
-- [[Kubernetes|Kubernetes]]
+- [[Local Dapr|Local Dapr]]
+- [[Local Kubernetes|Local Kubernetes]]
 - [[Azure Container Apps|Azure Container Apps]]
 
 Salient Features
