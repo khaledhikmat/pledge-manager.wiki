@@ -5,7 +5,8 @@ General Info
 
 Developer Notes
 ========
-- [[Getting Started|Getting Started]]
+- [[Macro Architecture|Macro Architecture]]
+- [[Running Locally|Running Locally]]
 - [[Backend|Backend]]
 - [[Frontend|Frontend]]
 
@@ -19,3 +20,6 @@ Deployment
 - [[Kubernetes|Kubernetes]]
 - [[Azure Container Apps|Azure Container Apps]]
 
+Salient Features
+========
+- [[Campaign Modes|Campaign Modes]]

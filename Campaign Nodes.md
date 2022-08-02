@@ -1,0 +1,12 @@
+- Test pledges against `CAMP-00001` which is configured for auto approval mode.
+- Test pledges against `CAMP-00002` which is configured for manual approval.
+- Test pledges against `CAMP-00003` which is configured for hybrid.
+- Test pledges against `CAMP-00004` which is configured for hybrid.
+- Test restricted amounts.
+- Test min/max amounts.
+- Test anonymous auto approval.
+- Test match.
+- Test pledge approval.
+- Test pledge rejection.
+- Test auto-deactivation.
+- Test campaign update inlcuding behavior.
