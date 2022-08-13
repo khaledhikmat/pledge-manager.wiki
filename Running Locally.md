@@ -7,23 +7,12 @@ The following are needed to be installed on your local machine:
 - [Docker](https://docs.docker.com/get-docker/)
 - [DAPR](https://docs.dapr.io/getting-started/)
 
-*Please note that DAPR auto-runs Redis and Zipkin Docker containers.* 
-
-## Azure Resources
-
 Although we are running in local mode, there are some resources that must be created in Azure:
 - Resource Group i.e. `pledge-manager`
-- SignalR Service in the above resource group i.e. `pledges`
-- Cosmos DB in the above resource group i.e. `pledge-manager-db`
+- SignalR Free Service in the above resource group i.e. `pledges`
+- Cosmos Serverless DB in the above resource group i.e. `pledge-manager-db`
 
-## SignalR Service
-
-Using an Azure account, create a free SignalR service and get its connection string. Since this is a secret, never check it in source. Instead update these two shell scripts to have your SignalR connection string:
-
-- `./src/backend/campaigns/start-selfhosted.sh`
-- `./src/frontend/api/start-selfhosted.sh`
-
-## Redis
+In addition, DAPR auto-runs Redis and Zipkin Docker containers when installed locally. Although you can, but there is no reason to interact with Redis directly. If, however, you feel you need to examine its cache, here are some useful commands:
 
 *Using a terminal session, access Redis Docker CLI*
 
@@ -51,37 +40,47 @@ HGET statestore||CAMP-00001 data
 
 ## Backend
 
-*Using a terminal session, start the backend campaigns*
+The below instructions assume the following:
+- You have Powershell 7.x. This runs on Windows, MacOS and Linux machines.
+- You have installed the Azure Module: `Install-Module -Name Az`
+- You have installed the Azure Account Module: `Install-Module Az.Accounts`
+- You performed Azure Connection: `Connect-AzAccount`
+
+*Using a Powershell session, start the backend campaigns*
 
 ```
 cd src/backend/campaigns
-bash ./start-selfhosted.sh
+./start-selfhosted.ps1
 ```
 
-*Using a terminal session, start the simulator to simulate donors and pledges*
-
-```
-cd src/backend/simulator
-bash ./start-selfhosted-simulate-donors.sh
-bash ./start-selfhosted-simulate-pledges-one-campaign.sh
-```
-
-*Using Postman, issue different commands as needed*
-
-Use the [Postman collection](./src/backend/postman/pledge-manager-collection.json):
-- Create an institution
-- Create an associated campaign (for now please use CAMP-00001 as the identifier :-))
-- Submit several pledge for several donors 
+The above Powershell command is quite sophisticated:
+- Executes a Powershell script to delete the Pledge Manager Cosmos DB in Azure (to start afresh) and clears out all the local Redis cache.
+- Executes a Powershell script as a thred to monitor/ping the backend application. Once it is up, it runs the following against it:
+    - Load Sample Data
+    - Simulate Donors (by auto-register them)
+- Executes a DAPR CLI command to start the backend
 
 ## Frontend
 
-*Using a terminal session, start the frontend API*
+*Using a Powershell session, start the frontend API*
 
 ```
 cd src/frontend/api
-- dotnet run
+./start-selfhosted.ps1
 ```
+
+## Simulation
+
+*Using a terminal Powershell session, start the simulator to simulate donors and pledges*
+
+```
+cd src/scripts
+./simulate-pledges.ps1
+```
+
+The above command will simulate pledges against campaign `CAMP-0001` which is configured as auto-approval.
 
 *Using a browser, access the frontend in a browser*
 [https://localhost:6002](https://localhost:6002)
 
+Navigate to `CAMP-0001` camaign to watch real-time pledges coming in from the simulation.
