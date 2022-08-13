@@ -8,4 +8,6 @@ The `Campaign Container` also stores `Pledges` and `Donors` using the Campaign I
 
 Since the `Campaign Container` stores non-homegenous items (Campaigns, Pledges and Donors), there is a need to add a discriminating field to allow for quick searches.
 
+The object model relies on de-normalization to allow for quick queries. For example, campaigns contain institutiion names. While de-normalization is great for querying, it does add an additinal complexity which is to update campaigns when institution names change.  
+
 
