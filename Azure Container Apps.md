@@ -7,4 +7,4 @@ cd src/deploy/aca/bicep
 az deployment sub create --location eastus --template-file ./main.bicep --parameters ./dev-env-params.json
 ```
 
-Github action takes care of the above automatically.
+Github Actions take care of the above automatically.

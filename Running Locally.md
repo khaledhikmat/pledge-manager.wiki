@@ -1,4 +1,4 @@
-The easiest way to experiment with `pledge-manager` is to run it locally. This page describes how you can do that.
+The easiest way to experiment with `pledge-manager` is to run it locally. This page describes how you can achieve that.
 
 ## Pre-requisites
 
