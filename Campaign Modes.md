@@ -7,8 +7,9 @@ In addition, campaigns have behaviors to govern how campaigns operate:
 - Restricted amounts.
 - Min/max amounts.
 - Anonymous auto approval.
-- Regular Match.
-- Deferred Match.
+- Regular Matches.
+- Deferred Matches.
 - Pledge Approval or Rejection.
 - Auto-deactivation when goal is reached.
+- Goal Setting.
 - Behavior Update.
