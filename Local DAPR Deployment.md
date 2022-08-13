@@ -1,0 +1,1 @@
+To deploy the application locally, please refer to the [[Running Locally |Running Locally]] documentation. 

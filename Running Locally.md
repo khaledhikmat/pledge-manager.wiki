@@ -12,6 +12,8 @@ Although we are running in local mode, there are some resources that must be cre
 - SignalR Free Service in the above resource group i.e. `pledges`
 - Cosmos Serverless DB in the above resource group i.e. `pledge-manager-db`
 
+In non-local mode (deployed in [[Azure Container App | Azure Container App]]), the deployment process (written in Bicep) auto-deploys the required Azure resources. Hence the above Azure resources are already required in local mode. 
+
 In addition, DAPR auto-runs Redis and Zipkin Docker containers when installed locally. Although you can, but there is no reason to interact with Redis directly. If, however, you feel you need to examine its cache, here are some useful commands:
 
 *Using a terminal session, access Redis Docker CLI*
@@ -78,9 +80,9 @@ cd src/scripts
 ./simulate-pledges.ps1
 ```
 
-The above command will simulate pledges against campaign `CAMP-0001` which is configured as auto-approval.
+The above command simulates pledges against campaign `CAMP-0001` which is configured for auto-approval.
 
 *Using a browser, access the frontend in a browser*
 [https://localhost:6002](https://localhost:6002)
 
-Navigate to `CAMP-0001` camaign to watch real-time pledges coming in from the simulation.
+Navigate to `CAMP-0001` campaign to watch real-time pledges coming in from the simulation.

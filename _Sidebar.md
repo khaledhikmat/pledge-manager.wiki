@@ -9,15 +9,11 @@ Developer Notes
 - [[Running Locally|Running Locally]]
 - [[Backend|Backend]]
 - [[Frontend|Frontend]]
-
-Design Notes
-========
 - [[Data Store|Data Store]]
 
 Deployment
 ========
-- [[Local Dapr|Local Dapr]]
-- [[Local Kubernetes|Local Kubernetes]]
+- [[Local DAPR Deployment |Local DAPR Deployment]]
 - [[Azure Container Apps|Azure Container Apps]]
 
 Salient Features

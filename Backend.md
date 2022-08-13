@@ -26,7 +26,6 @@ cd src
 ```
 dotnet new classlib -o shared
 dotnet new webapi -o campaigns
-dotnet new console -o simulator
 ```
 
 ## Nuget Packages
@@ -39,7 +38,6 @@ dotnet add package Dapr.Actors.AspNetCore
 
 ```
 dotnet add campaigns/campaigns.csproj reference ../shared/shared.csproj
-dotnet add simulator/simulator.csproj reference ../shared/shared.csproj
 ```
 
 ## Services
