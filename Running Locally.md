@@ -12,9 +12,9 @@ Although we are running in local mode, there are some resources that must be cre
 - SignalR Free Service in the above resource group i.e. `pledges`
 - Cosmos Serverless DB in the above resource group i.e. `pledge-manager-db`
 
-In non-local mode (deployed in [[Azure Container App | Azure Container App]]), the deployment process (written in Bicep) auto-deploys the required Azure resources. Hence the above Azure resources are already required in local mode. 
+In non-local mode (deployed in [[Azure Container Apps | Azure Container Apps]]), the deployment process (written in Bicep) auto-deploys the required Azure resources. Hence the above Azure resources are only required in local mode. 
 
-In addition, DAPR auto-runs Redis and Zipkin Docker containers when installed locally. Although you can, but there is no reason to interact with Redis directly. If, however, you feel you need to examine its cache, here are some useful commands:
+In addition, DAPR auto-runs Redis and Zipkin Docker containers when installed locally. Although you can, but there is really no reason to interact with Redis directly. If, however, you feel you need to examine Redis cache, here are some useful commands:
 
 *Using a terminal session, access Redis Docker CLI*
 
