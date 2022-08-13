@@ -9,6 +9,13 @@ The following are needed to be installed on your local machine:
 
 *Please note that DAPR auto-runs Redis and Zipkin Docker containers.* 
 
+## Azure Resources
+
+Although we are running in local mode, there are some resources that must be created in Azure:
+- Resource Group i.e. `pledge-manager`
+- SignalR Service in the above resource group i.e. `pledges`
+- Cosmos DB in the above resource group i.e. `pledge-manager-db`
+
 ## SignalR Service
 
 Using an Azure account, create a free SignalR service and get its connection string. Since this is a secret, never check it in source. Instead update these two shell scripts to have your SignalR connection string:
