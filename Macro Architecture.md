@@ -5,7 +5,7 @@
 ## Azure Services
 - SignalR: Real-time updates to Blazor App clients
 - Redis: State Store and Pub/Sub in local mode
-- CosmosDB: Domain Entities in published mode
+- CosmosDB: Domain Entities in local & published mode
 - Service Bus: Pub/Sub in published mode
 - Azure Container Apps: hosts all containers
 
