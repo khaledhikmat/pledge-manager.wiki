@@ -7,6 +7,8 @@ The following are needed to be installed on your local machine:
 - [Docker](https://docs.docker.com/get-docker/)
 - [DAPR](https://docs.dapr.io/getting-started/)
 
+For a full list of developer tools, please refer to this [[document | Developer Machine]] for details.
+
 Although we are running in local mode, there are some resources that must be created in Azure:
 - Resource Group i.e. `pledge-manager`
 - SignalR Free Service in the above resource group i.e. `pledges`
